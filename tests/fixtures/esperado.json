@@ -1,0 +1,47 @@
+{
+ "preta": {
+  "w": 320,
+  "h": 240,
+  "brilho": 5.0,
+  "nitidez": 0.0,
+  "aviso": "forte",
+  "aviso_painel": "forte",
+  "aviso_teto": "forte"
+ },
+ "lisa": {
+  "w": 320,
+  "h": 240,
+  "brilho": 128.0,
+  "nitidez": 0.0,
+  "aviso": "forte",
+  "aviso_painel": "forte",
+  "aviso_teto": "nenhum"
+ },
+ "boa": {
+  "w": 320,
+  "h": 240,
+  "brilho": 116.7115478515625,
+  "nitidez": 30479.154296875,
+  "aviso": "nenhum",
+  "aviso_painel": "nenhum",
+  "aviso_teto": "nenhum"
+ },
+ "meia_luz": {
+  "w": 320,
+  "h": 240,
+  "brilho": 16.240272521972656,
+  "nitidez": 738.8167724609375,
+  "aviso": "dica",
+  "aviso_painel": "nenhum",
+  "aviso_teto": "dica"
+ },
+ "borrada": {
+  "w": 320,
+  "h": 240,
+  "brilho": 116.72984313964844,
+  "nitidez": 1.1636402606964111,
+  "aviso": "forte",
+  "aviso_painel": "forte",
+  "aviso_teto": "nenhum"
+ }
+}
